@@ -1,0 +1,205 @@
+[
+  {
+    "snr_db": 0.0,
+    "ber": 0.8333333333333334,
+    "bler": 0.8333333333333334,
+    "throughput_bps": 726.7292635105655,
+    "frames": 36
+  },
+  {
+    "snr_db": 0.25,
+    "ber": 0.6666666666666666,
+    "bler": 0.6666666666666666,
+    "throughput_bps": 749.4550817506392,
+    "frames": 45
+  },
+  {
+    "snr_db": 0.5,
+    "ber": 0.6818181818181818,
+    "bler": 0.6818181818181818,
+    "throughput_bps": 744.703734673981,
+    "frames": 44
+  },
+  {
+    "snr_db": 0.75,
+    "ber": 0.44776119402985076,
+    "bler": 0.44776119402985076,
+    "throughput_bps": 735.2350020516378,
+    "frames": 67
+  },
+  {
+    "snr_db": 1.0,
+    "ber": 0.40540540540540543,
+    "bler": 0.40540540540540543,
+    "throughput_bps": 737.3893797653651,
+    "frames": 74
+  },
+  {
+    "snr_db": 1.25,
+    "ber": 0.3191489361702128,
+    "bler": 0.3191489361702128,
+    "throughput_bps": 747.9759866172628,
+    "frames": 94
+  },
+  {
+    "snr_db": 1.5,
+    "ber": 0.15833333333333333,
+    "bler": 0.15833333333333333,
+    "throughput_bps": 745.5253595236093,
+    "frames": 120
+  },
+  {
+    "snr_db": 1.75,
+    "ber": 0.15,
+    "bler": 0.15,
+    "throughput_bps": 748.0857898638804,
+    "frames": 120
+  },
+  {
+    "snr_db": 2.0,
+    "ber": 0.11666666666666667,
+    "bler": 0.11666666666666667,
+    "throughput_bps": 745.15095960234,
+    "frames": 120
+  },
+  {
+    "snr_db": 2.25,
+    "ber": 0.041666666666666664,
+    "bler": 0.041666666666666664,
+    "throughput_bps": 750.3588507322421,
+    "frames": 120
+  },
+  {
+    "snr_db": 2.5,
+    "ber": 0.025,
+    "bler": 0.025,
+    "throughput_bps": 747.8844172438961,
+    "frames": 120
+  },
+  {
+    "snr_db": 2.75,
+    "ber": 0.008333333333333333,
+    "bler": 0.008333333333333333,
+    "throughput_bps": 751.243612529641,
+    "frames": 120
+  },
+  {
+    "snr_db": 3.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 747.6101498994698,
+    "frames": 120
+  },
+  {
+    "snr_db": 3.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 731.8495601863066,
+    "frames": 120
+  },
+  {
+    "snr_db": 3.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 749.5569330190609,
+    "frames": 120
+  },
+  {
+    "snr_db": 3.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 746.0743325592664,
+    "frames": 120
+  },
+  {
+    "snr_db": 4.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 744.7795532522875,
+    "frames": 120
+  },
+  {
+    "snr_db": 4.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 751.3739271788436,
+    "frames": 120
+  },
+  {
+    "snr_db": 4.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 749.8956366767429,
+    "frames": 120
+  },
+  {
+    "snr_db": 4.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 748.2009207473837,
+    "frames": 120
+  },
+  {
+    "snr_db": 5.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 745.5793641670309,
+    "frames": 120
+  },
+  {
+    "snr_db": 5.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 752.0506483736233,
+    "frames": 120
+  },
+  {
+    "snr_db": 5.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 747.2677462218955,
+    "frames": 120
+  },
+  {
+    "snr_db": 5.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 744.8465215879601,
+    "frames": 120
+  },
+  {
+    "snr_db": 6.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 743.9918483118587,
+    "frames": 120
+  },
+  {
+    "snr_db": 6.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 734.9650039731608,
+    "frames": 120
+  },
+  {
+    "snr_db": 6.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 745.8769494136606,
+    "frames": 120
+  },
+  {
+    "snr_db": 6.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 750.4006045105192,
+    "frames": 120
+  },
+  {
+    "snr_db": 7.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 728.8370808542539,
+    "frames": 120
+  }
+]

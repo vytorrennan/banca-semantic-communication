@@ -1,0 +1,2713 @@
+{
+ "sessions": {
+  "1": [
+   {
+    "condition": "clean",
+    "best_conv": {
+     "profile": "structured-cbor-rs-ba1edf3dae",
+     "success": 1.0,
+     "cost": 4231.957783641161,
+     "uses": 239.95778364116094,
+     "state_bits": 3992,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m8",
+     "success": 1.0,
+     "cost": 120206.94722955146,
+     "uses": 94.94722955145119,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.9-m8-b1",
+     "success": 1.0,
+     "cost": 3744.5778364116095,
+     "uses": 184.5778364116095,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "bsc-0.005",
+    "best_conv": {
+     "profile": "structured-cbor-rs-b4930654de",
+     "success": 1.0,
+     "cost": 4775.831134564643,
+     "uses": 959.8311345646438,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r5-m1",
+     "success": 0.9986807387862797,
+     "cost": 121990.60158311346,
+     "uses": 1878.6015831134564,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.9-m4-b1",
+     "success": 0.9934036939313984,
+     "cost": 4296.374670184697,
+     "uses": 736.3746701846966,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "bsc-0.02",
+    "best_conv": {
+     "profile": "structured-cbor-conv-8720b7da62",
+     "success": 0.996042216358839,
+     "cost": 5372.0,
+     "uses": 1572.0,
+     "state_bits": 3800,
+     "family": "conv"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9947229551451188,
+     "cost": 123117.76253298153,
+     "uses": 3005.7625329815305,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.7-m1-b1",
+     "success": 1.0,
+     "cost": 4504.806068601583,
+     "uses": 944.8060686015831,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "bsc-0.05",
+    "best_conv": {
+     "profile": "structured-cbor-polar5g-86d384138c",
+     "success": 0.9920844327176781,
+     "cost": 5560.0,
+     "uses": 1536.0,
+     "state_bits": 4024,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9907651715039578,
+     "cost": 123877.20316622691,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "success": 1.0,
+     "cost": 4881.920844327176,
+     "uses": 1321.9208443271768,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "bsc-0.1",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-166843f9a2",
+     "success": 0.9986807387862797,
+     "cost": 6456.0,
+     "uses": 2304.0,
+     "state_bits": 4152,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r16-m8",
+     "success": 0.9947229551451188,
+     "cost": 126196.62269129287,
+     "uses": 6076.622691292876,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "success": 0.9973614775725593,
+     "cost": 5212.64511873351,
+     "uses": 1652.6451187335092,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "awgn-16",
+    "best_conv": {
+     "profile": "structured-cbor-conv-400e3286fe",
+     "success": 0.9973614775725593,
+     "cost": 4372.0,
+     "uses": 396.0,
+     "state_bits": 3976,
+     "family": "conv"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 1.0,
+     "cost": 120487.7203166227,
+     "uses": 375.7203166226913,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.9-m6-b1",
+     "success": 0.9973614775725593,
+     "cost": 3805.767810026385,
+     "uses": 245.76781002638523,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "awgn-12",
+    "best_conv": {
+     "profile": "structured-cbor-rs-1ffcaca0cc",
+     "success": 1.0,
+     "cost": 4463.915567282322,
+     "uses": 479.9155672823219,
+     "state_bits": 3984,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 1.0,
+     "cost": 120487.7203166227,
+     "uses": 375.7203166226913,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.7-m6-b1",
+     "success": 0.9947229551451188,
+     "cost": 3875.796833773087,
+     "uses": 315.7968337730871,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "awgn-8",
+    "best_conv": {
+     "profile": "structured-cbor-conv-cd628dc537",
+     "success": 1.0,
+     "cost": 4754.0,
+     "uses": 786.0,
+     "state_bits": 3968,
+     "family": "conv"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 1.0,
+     "cost": 120863.44063324538,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.7-m4-b1",
+     "success": 1.0,
+     "cost": 4033.2110817941953,
+     "uses": 473.21108179419525,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "awgn-4",
+    "best_conv": {
+     "profile": "structured-cbor-rs-9683c1fc3e",
+     "success": 1.0,
+     "cost": 5031.831134564643,
+     "uses": 1215.831134564644,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r4-m1",
+     "success": 0.9986807387862797,
+     "cost": 121614.88126649076,
+     "uses": 1502.8812664907653,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "success": 0.9934036939313984,
+     "cost": 4221.448548812665,
+     "uses": 661.4485488126649,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "awgn-0",
+    "best_conv": {
+     "profile": "structured-cbor-polar5g-86d384138c",
+     "success": 1.0,
+     "cost": 5560.0,
+     "uses": 1536.0,
+     "state_bits": 4024,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 1.0,
+     "cost": 123877.20316622691,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "success": 0.9973614775725593,
+     "cost": 4661.927440633245,
+     "uses": 1101.9274406332454,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "awgn-m3",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-166843f9a2",
+     "success": 0.9907651715039578,
+     "cost": 6456.0,
+     "uses": 2304.0,
+     "state_bits": 4152,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r24-m1",
+     "success": 1.0,
+     "cost": 129137.28759894459,
+     "uses": 9017.287598944591,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "success": 1.0,
+     "cost": 5567.8812664907655,
+     "uses": 1983.8812664907653,
+     "state_bits": 3584
+    }
+   },
+   {
+    "condition": "awgn-m6",
+    "best_conv": {
+     "profile": "structured-cbor-polar5g-7ff8f11998",
+     "success": 0.9920844327176781,
+     "cost": 10168.0,
+     "uses": 6144.0,
+     "state_bits": 4024,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r48-m1",
+     "success": 0.9986807387862797,
+     "cost": 138154.57519788918,
+     "uses": 18034.575197889182,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.2-m1-b1",
+     "success": 1.0,
+     "cost": 6864.802110817942,
+     "uses": 3304.802110817942,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "burst",
+    "best_conv": {
+     "profile": "structured-cbor-rs-33ff74fa2e",
+     "success": 1.0,
+     "cost": 5551.831134564643,
+     "uses": 1727.831134564644,
+     "state_bits": 3824,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.996042216358839,
+     "cost": 123877.20316622691,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "success": 1.0,
+     "cost": 4881.920844327176,
+     "uses": 1321.9208443271768,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "packet-loss",
+    "best_conv": {
+     "profile": "structured-cbor-rs-b4930654de",
+     "success": 0.978891820580475,
+     "cost": 4775.831134564643,
+     "uses": 959.8311345646438,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.978891820580475,
+     "cost": 120863.44063324538,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "success": 0.9973614775725593,
+     "cost": 4930.8970976253295,
+     "uses": 1322.8970976253297,
+     "state_bits": 3608
+    }
+   },
+   {
+    "condition": "packet-loss-10",
+    "best_conv": {
+     "profile": "structured-cbor-rs-b4930654de",
+     "success": 0.9010554089709762,
+     "cost": 4775.831134564643,
+     "uses": 959.8311345646438,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.9010554089709762,
+     "cost": 120863.44063324538,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.3333-m1-b2",
+     "success": 0.9920844327176781,
+     "cost": 5616.393139841689,
+     "uses": 1984.3931398416887,
+     "state_bits": 3632
+    }
+   },
+   {
+    "condition": "fading",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4edf73d990",
+     "success": 0.9868073878627969,
+     "cost": 57304.0,
+     "uses": 9248.0,
+     "state_bits": 48056,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r48-m2",
+     "success": 0.9907651715039578,
+     "cost": 138214.56464379947,
+     "uses": 18094.564643799473,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m1-b4",
+     "success": 0.996042216358839,
+     "cost": 5058.8970976253295,
+     "uses": 1450.8970976253297,
+     "state_bits": 3608
+    }
+   },
+   {
+    "condition": "fading-16",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "success": 0.9934036939313984,
+     "cost": 7264.0,
+     "uses": 3104.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r12-m1",
+     "success": 0.9920844327176781,
+     "cost": 124660.6437994723,
+     "uses": 4540.6437994722955,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m1-b2",
+     "success": 0.996042216358839,
+     "cost": 4993.920844327176,
+     "uses": 1385.9208443271768,
+     "state_bits": 3608
+    }
+   },
+   {
+    "condition": "cellular-20",
+    "best_conv": {
+     "profile": "structured-cbor-polar5g-a2736ffbd8",
+     "success": 0.9973614775725593,
+     "cost": 5578.719999999999,
+     "uses": 1386.7199999999998,
+     "state_bits": 4192,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r3-m2",
+     "success": 0.9947229551451188,
+     "cost": 121533.47947229551,
+     "uses": 1421.4794722955144,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m4-b1",
+     "success": 0.9973614775725593,
+     "cost": 4455.8186807387865,
+     "uses": 895.818680738786,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "cellular-15",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-799d4c1079",
+     "success": 0.9934036939313984,
+     "cost": 6176.959999999999,
+     "uses": 1848.9599999999994,
+     "state_bits": 4328,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r5-m2",
+     "success": 0.996042216358839,
+     "cost": 122365.47081794195,
+     "uses": 2253.470817941953,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "success": 0.9934036939313984,
+     "cost": 4949.36253298153,
+     "uses": 1389.3625329815302,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "cellular-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "success": 0.9947229551451188,
+     "cost": 7857.919999999998,
+     "uses": 3697.9199999999987,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9920844327176781,
+     "cost": 124540.34786279683,
+     "uses": 4420.347862796834,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "success": 0.996042216358839,
+     "cost": 6021.025224274406,
+     "uses": 2437.0252242744064,
+     "state_bits": 3584
+    }
+   },
+   {
+    "condition": "cellular-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9986807387862797,
+     "cost": 14791.520000000002,
+     "uses": 10631.520000000002,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r24-m1",
+     "success": 0.9907651715039578,
+     "cost": 130605.36759894459,
+     "uses": 10485.367598944591,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.1667-m1-b1",
+     "success": 0.9907651715039578,
+     "cost": 8286.489076517151,
+     "uses": 4702.489076517151,
+     "state_bits": 3584
+    }
+   },
+   {
+    "condition": "cellular-0",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.899736147757256,
+     "cost": 14791.520000000002,
+     "uses": 10631.520000000002,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.9986807387862797,
+     "cost": 147947.498469657,
+     "uses": 27827.498469656995,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.996042216358839,
+     "cost": 18912.78248021108,
+     "uses": 15344.78248021108,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "cellular-fast-20",
+    "best_conv": {
+     "profile": "structured-cbor-rs-9683c1fc3e",
+     "success": 0.9947229551451188,
+     "cost": 5356.8,
+     "uses": 1540.8,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r3-m1",
+     "success": 0.996042216358839,
+     "cost": 121533.47947229551,
+     "uses": 1421.4794722955144,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.6-m1-b1",
+     "success": 1.0,
+     "cost": 4949.36253298153,
+     "uses": 1389.3625329815302,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "cellular-fast-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "success": 0.9973614775725593,
+     "cost": 7857.919999999998,
+     "uses": 3697.9199999999987,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9920844327176781,
+     "cost": 123710.92664907651,
+     "uses": 3598.926649076517,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.3333-m1-b1",
+     "success": 0.9986807387862797,
+     "cost": 6021.025224274406,
+     "uses": 2437.0252242744064,
+     "state_bits": 3584
+    }
+   },
+   {
+    "condition": "wifi-25",
+    "best_conv": {
+     "profile": "structured-cbor-rs-bf5e8cbf35",
+     "success": 0.9920844327176781,
+     "cost": 4624.0,
+     "uses": 640.0,
+     "state_bits": 3984,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m6",
+     "success": 0.9907651715039578,
+     "cost": 120630.62796833774,
+     "uses": 518.6279683377309,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.7-m8-b1",
+     "success": 0.996042216358839,
+     "cost": 4040.0,
+     "uses": 480.0,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "wifi-20",
+    "best_conv": {
+     "profile": "structured-cbor-rs-1ffcaca0cc",
+     "success": 0.9947229551451188,
+     "cost": 4784.0,
+     "uses": 800.0,
+     "state_bits": 3984,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 0.9947229551451188,
+     "cost": 120790.62796833774,
+     "uses": 678.6279683377309,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.7-m6-b1",
+     "success": 0.996042216358839,
+     "cost": 4200.0,
+     "uses": 640.0,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "wifi-15",
+    "best_conv": {
+     "profile": "structured-cbor-rs-b4930654de",
+     "success": 1.0,
+     "cost": 5256.0,
+     "uses": 1440.0,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.9986807387862797,
+     "cost": 121269.36147757256,
+     "uses": 1157.3614775725594,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.7-m4-b1",
+     "success": 0.9947229551451188,
+     "cost": 4360.0,
+     "uses": 800.0,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "wifi-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-dde5f2b136",
+     "success": 0.9907651715039578,
+     "cost": 5960.0,
+     "uses": 1920.0,
+     "state_bits": 4040,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r4-m1",
+     "success": 0.9986807387862797,
+     "cost": 122384.92875989446,
+     "uses": 2272.9287598944593,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.4-m4-b1",
+     "success": 0.9973614775725593,
+     "cost": 4840.0,
+     "uses": 1280.0,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "wifi-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-166843f9a2",
+     "success": 0.9934036939313984,
+     "cost": 7512.0,
+     "uses": 3360.0,
+     "state_bits": 4152,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9920844327176781,
+     "cost": 124440.8654353562,
+     "uses": 4328.865435356201,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.5-m1-b1",
+     "success": 0.9920844327176781,
+     "cost": 5627.96833773087,
+     "uses": 2067.9683377308706,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "iot-20",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "success": 0.9907651715039578,
+     "cost": 7362.0,
+     "uses": 3202.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9947229551451188,
+     "cost": 124036.8759894459,
+     "uses": 3916.8759894459104,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.4-m1-b1",
+     "success": 0.9907651715039578,
+     "cost": 5284.986807387862,
+     "uses": 1724.9868073878629,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "iot-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9934036939313984,
+     "cost": 13762.0,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r32-m1",
+     "success": 0.9934036939313984,
+     "cost": 132646.672823219,
+     "uses": 12526.672823218998,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "success": 0.9907651715039578,
+     "cost": 10447.944591029023,
+     "uses": 6887.944591029024,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "iot-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9261213720316622,
+     "cost": 13762.0,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.9907651715039578,
+     "cost": 145170.64643799473,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.9854881266490765,
+     "cost": 17340.92612137203,
+     "uses": 13772.926121372031,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "iot-0",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.7229551451187335,
+     "cost": 13762.0,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.8825857519788918,
+     "cost": 145170.64643799473,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.8839050131926122,
+     "cost": 17340.92612137203,
+     "uses": 13772.926121372031,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "iot-m5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.3548812664907652,
+     "cost": 13762.0,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.554089709762533,
+     "cost": 145170.64643799473,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "success": 0.6754617414248021,
+     "cost": 18966.569920844326,
+     "uses": 2934.569920844327,
+     "state_bits": 16032
+    }
+   },
+   {
+    "condition": "iot-m10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4edf73d990",
+     "success": 0.04221635883905013,
+     "cost": 57658.0,
+     "uses": 9602.0,
+     "state_bits": 48056,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m2",
+     "success": 0.13192612137203166,
+     "cost": 145209.71503957783,
+     "uses": 25089.715039577837,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "success": 0.2598944591029024,
+     "cost": 37657.27440633246,
+     "uses": 2321.274406332454,
+     "state_bits": 35336
+    }
+   }
+  ],
+  "100": [
+   {
+    "condition": "clean",
+    "best_conv": {
+     "profile": "structured-cbor-rs-ba1edf3dae",
+     "success": 1.0,
+     "cost": 279.87778364116093,
+     "uses": 239.95778364116094,
+     "state_bits": 3992,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m8",
+     "success": 1.0,
+     "cost": 1296.067229551451,
+     "uses": 94.94722955145119,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.9-m8-b1",
+     "success": 1.0,
+     "cost": 200.29540897097627,
+     "uses": 40.05540897097625,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "bsc-0.005",
+    "best_conv": {
+     "profile": "structured-cbor-rs-b4930654de",
+     "success": 1.0,
+     "cost": 997.9911345646437,
+     "uses": 959.8311345646438,
+     "state_bits": 3816,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r5-m1",
+     "success": 0.9986807387862797,
+     "cost": 3079.7215831134563,
+     "uses": 1878.6015831134564,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.8-m1-b1",
+     "success": 1.0,
+     "cost": 336.5170448548813,
+     "uses": 176.27704485488127,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "bsc-0.02",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-788fc81048",
+     "success": 0.9986807387862797,
+     "cost": 1406.48,
+     "uses": 1366.0,
+     "state_bits": 4048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9947229551451188,
+     "cost": 4206.88253298153,
+     "uses": 3005.7625329815305,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.7-m1-b1",
+     "success": 0.996042216358839,
+     "cost": 361.75846965699213,
+     "uses": 201.5184696569921,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "bsc-0.05",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "success": 0.996042216358839,
+     "cost": 1504.5509234828496,
+     "uses": 1025.3509234828496,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9907651715039578,
+     "cost": 4958.403166226913,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m1-b1",
+     "success": 1.0,
+     "cost": 441.6753562005277,
+     "uses": 281.4353562005277,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "bsc-0.1",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "success": 0.9986807387862797,
+     "cost": 2018.5063852242745,
+     "uses": 1538.0263852242745,
+     "state_bits": 48048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r16-m8",
+     "success": 0.9947229551451188,
+     "cost": 7277.822691292876,
+     "uses": 6076.622691292876,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "success": 0.9986807387862797,
+     "cost": 583.6330343007916,
+     "uses": 423.15303430079155,
+     "state_bits": 16048
+    }
+   },
+   {
+    "condition": "awgn-16",
+    "best_conv": {
+     "profile": "structured-cbor-polar5g-43bea40bcb",
+     "success": 1.0,
+     "cost": 384.0,
+     "uses": 342.0,
+     "state_bits": 4200,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 1.0,
+     "cost": 1576.8403166226913,
+     "uses": 375.7203166226913,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.9-m6-b1",
+     "success": 1.0,
+     "cost": 213.31651715039578,
+     "uses": 53.07651715039578,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "awgn-12",
+    "best_conv": {
+     "profile": "structured-cbor-rs-1ffcaca0cc",
+     "success": 1.0,
+     "cost": 519.7555672823219,
+     "uses": 479.9155672823219,
+     "state_bits": 3984,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 1.0,
+     "cost": 1576.8403166226913,
+     "uses": 375.7203166226913,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.7-m6-b1",
+     "success": 0.996042216358839,
+     "cost": 228.24263852242746,
+     "uses": 68.00263852242745,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "awgn-8",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-0c871329c4",
+     "success": 1.0,
+     "cost": 726.16,
+     "uses": 684.0,
+     "state_bits": 4216,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 1.0,
+     "cost": 1952.5606332453826,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.7-m4-b1",
+     "success": 1.0,
+     "cost": 261.7545118733509,
+     "uses": 101.51451187335093,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "awgn-4",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "success": 1.0,
+     "cost": 1066.08,
+     "uses": 1024.0,
+     "state_bits": 4208,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r4-m1",
+     "success": 0.9986807387862797,
+     "cost": 2704.0012664907654,
+     "uses": 1502.8812664907653,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m4-b1",
+     "success": 0.9907651715039578,
+     "cost": 301.4431662269129,
+     "uses": 141.20316622691294,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "awgn-0",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "success": 1.0,
+     "cost": 1504.5509234828496,
+     "uses": 1025.3509234828496,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 1.0,
+     "cost": 4958.403166226913,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "success": 0.9947229551451188,
+     "cost": 395.1146701846966,
+     "uses": 234.87467018469658,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "awgn-m3",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "success": 0.9973614775725593,
+     "cost": 2018.5063852242745,
+     "uses": 1538.0263852242745,
+     "state_bits": 48048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r24-m1",
+     "success": 1.0,
+     "cost": 10218.487598944592,
+     "uses": 9017.287598944591,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "success": 1.0,
+     "cost": 583.6330343007916,
+     "uses": 423.15303430079155,
+     "state_bits": 16048
+    }
+   },
+   {
+    "condition": "awgn-m6",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "success": 0.9920844327176781,
+     "cost": 3559.305540897097,
+     "uses": 3080.1055408970974,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r48-m1",
+     "success": 0.9986807387862797,
+     "cost": 19235.775197889183,
+     "uses": 18034.575197889182,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.2-m1-b1",
+     "success": 0.9947229551451188,
+     "cost": 863.8283905013193,
+     "uses": 703.5883905013193,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "burst",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "success": 0.9947229551451188,
+     "cost": 1431.6213192612136,
+     "uses": 954.5013192612137,
+     "state_bits": 47712,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.996042216358839,
+     "cost": 4958.403166226913,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "success": 0.9973614775725593,
+     "cost": 512.2769393139843,
+     "uses": 352.0369393139842,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "packet-loss",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "success": 0.978891820580475,
+     "cost": 994.2309234828496,
+     "uses": 513.3509234828496,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.978891820580475,
+     "cost": 1952.5606332453826,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "success": 0.9973614775725593,
+     "cost": 443.12633245382585,
+     "uses": 282.4063324538259,
+     "state_bits": 16072
+    }
+   },
+   {
+    "condition": "packet-loss-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-0c871329c4",
+     "success": 0.9010554089709762,
+     "cost": 726.16,
+     "uses": 684.0,
+     "state_bits": 4216,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.9010554089709762,
+     "cost": 1952.5606332453826,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b2",
+     "success": 0.9920844327176781,
+     "cost": 584.6275461741425,
+     "uses": 423.6675461741425,
+     "state_bits": 16096
+    }
+   },
+   {
+    "condition": "fading",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4edf73d990",
+     "success": 0.9868073878627969,
+     "cost": 9728.56,
+     "uses": 9248.0,
+     "state_bits": 48056,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r48-m2",
+     "success": 0.9907651715039578,
+     "cost": 19295.764643799474,
+     "uses": 18094.564643799473,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m1-b4",
+     "success": 0.9947229551451188,
+     "cost": 571.1263324538259,
+     "uses": 410.4063324538259,
+     "state_bits": 16072
+    }
+   },
+   {
+    "condition": "fading-16",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "success": 0.9934036939313984,
+     "cost": 3145.6,
+     "uses": 3104.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r12-m1",
+     "success": 0.9920844327176781,
+     "cost": 5741.843799472295,
+     "uses": 4540.6437994722955,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m1-b2",
+     "success": 0.9986807387862797,
+     "cost": 506.15535620052765,
+     "uses": 345.4353562005277,
+     "state_bits": 16072
+    }
+   },
+   {
+    "condition": "cellular-20",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "success": 0.9986807387862797,
+     "cost": 1253.3127176781004,
+     "uses": 772.4327176781003,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r3-m2",
+     "success": 0.9947229551451188,
+     "cost": 2622.5994722955143,
+     "uses": 1421.4794722955144,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.6-m4-b1",
+     "success": 0.996042216358839,
+     "cost": 468.60327176781004,
+     "uses": 308.36327176781003,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "cellular-15",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "success": 1.0,
+     "cost": 1869.57889182058,
+     "uses": 1390.37889182058,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r5-m2",
+     "success": 0.996042216358839,
+     "cost": 3454.590817941953,
+     "uses": 2253.470817941953,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.6-m1-b1",
+     "success": 0.9973614775725593,
+     "cost": 564.7508179419524,
+     "uses": 404.51081794195244,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "cellular-10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "success": 0.9947229551451188,
+     "cost": 2951.0646965699207,
+     "uses": 2471.7846965699205,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9920844327176781,
+     "cost": 5621.547862796834,
+     "uses": 4420.347862796834,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "success": 0.9907651715039578,
+     "cost": 678.9895514511873,
+     "uses": 518.7495514511872,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "cellular-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9986807387862797,
+     "cost": 10673.120000000003,
+     "uses": 10631.520000000002,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r24-m1",
+     "success": 0.9907651715039578,
+     "cost": 11686.567598944592,
+     "uses": 10485.367598944591,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "success": 0.9920844327176781,
+     "cost": 1472.8576253298152,
+     "uses": 1119.417625329815,
+     "state_bits": 35344
+    }
+   },
+   {
+    "condition": "cellular-0",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.899736147757256,
+     "cost": 10673.120000000003,
+     "uses": 10631.520000000002,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.9986807387862797,
+     "cost": 29028.698469656996,
+     "uses": 27827.498469656995,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.996042216358839,
+     "cost": 15380.462480211081,
+     "uses": 15344.78248021108,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "cellular-fast-20",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "success": 0.9986807387862797,
+     "cost": 1428.7999999999997,
+     "uses": 1386.7199999999998,
+     "state_bits": 4208,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r3-m1",
+     "success": 0.996042216358839,
+     "cost": 2622.5994722955143,
+     "uses": 1421.4794722955144,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m4-b1",
+     "success": 0.9986807387862797,
+     "cost": 477.9537730870712,
+     "uses": 317.7137730870712,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "cellular-fast-10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "success": 0.996042216358839,
+     "cost": 2951.0646965699207,
+     "uses": 2471.7846965699205,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9920844327176781,
+     "cost": 4800.0466490765175,
+     "uses": 3598.926649076517,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.3333-m1-b1",
+     "success": 0.9947229551451188,
+     "cost": 773.1411081794195,
+     "uses": 612.6611081794194,
+     "state_bits": 16048
+    }
+   },
+   {
+    "condition": "wifi-25",
+    "best_conv": {
+     "profile": "structured-cbor-rs-bf5e8cbf35",
+     "success": 0.9920844327176781,
+     "cost": 679.84,
+     "uses": 640.0,
+     "state_bits": 3984,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m6",
+     "success": 0.9907651715039578,
+     "cost": 1719.7479683377308,
+     "uses": 518.6279683377309,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.9-m6-b1",
+     "success": 1.0,
+     "cost": 480.45108179419526,
+     "uses": 320.21108179419525,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "wifi-20",
+    "best_conv": {
+     "profile": "structured-cbor-rs-1ffcaca0cc",
+     "success": 0.9947229551451188,
+     "cost": 839.84,
+     "uses": 800.0,
+     "state_bits": 3984,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 0.9947229551451188,
+     "cost": 1879.7479683377308,
+     "uses": 678.6279683377309,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.7-m6-b1",
+     "success": 0.9986807387862797,
+     "cost": 480.6621635883905,
+     "uses": 320.4221635883905,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "wifi-15",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-f27525f244",
+     "success": 0.9907651715039578,
+     "cost": 1122.5686543535621,
+     "uses": 641.688654353562,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.9986807387862797,
+     "cost": 2358.481477572559,
+     "uses": 1157.3614775725594,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.7-m4-b1",
+     "success": 0.9973614775725593,
+     "cost": 499.4484432717678,
+     "uses": 339.2084432717678,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "wifi-10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "success": 0.9947229551451188,
+     "cost": 1602.2351451187335,
+     "uses": 1122.9551451187335,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r4-m1",
+     "success": 0.9986807387862797,
+     "cost": 3474.048759894459,
+     "uses": 2272.9287598944593,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.4-m4-b1",
+     "success": 0.9986807387862797,
+     "cost": 647.6278627968338,
+     "uses": 487.38786279683376,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "wifi-5",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "success": 0.9947229551451188,
+     "cost": 2723.4351451187335,
+     "uses": 2242.9551451187335,
+     "state_bits": 48048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9920844327176781,
+     "cost": 5529.9854353562005,
+     "uses": 4328.865435356201,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.4-m1-b1",
+     "success": 0.9986807387862797,
+     "cost": 840.1344591029024,
+     "uses": 679.8944591029024,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "iot-20",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "success": 0.9920844327176781,
+     "cost": 2622.921160949868,
+     "uses": 2143.641160949868,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9947229551451188,
+     "cost": 5118.075989445911,
+     "uses": 3916.8759894459104,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.5-m1-b1",
+     "success": 0.9920844327176781,
+     "cost": 456.36664907651715,
+     "uses": 296.12664907651714,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "iot-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9934036939313984,
+     "cost": 9643.6,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r32-m1",
+     "success": 0.9934036939313984,
+     "cost": 13727.872823218999,
+     "uses": 12526.672823218998,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "success": 0.9907651715039578,
+     "cost": 6923.544591029025,
+     "uses": 6887.944591029024,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "iot-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9261213720316622,
+     "cost": 9643.6,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.9907651715039578,
+     "cost": 26251.846437994725,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.9854881266490765,
+     "cost": 13808.606121372031,
+     "uses": 13772.926121372031,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "iot-0",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.7229551451187335,
+     "cost": 9643.6,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.8825857519788918,
+     "cost": 26251.846437994725,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.8839050131926122,
+     "cost": 13808.606121372031,
+     "uses": 13772.926121372031,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "iot-m5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.3548812664907652,
+     "cost": 9643.6,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.554089709762533,
+     "cost": 26251.846437994725,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "success": 0.6754617414248021,
+     "cost": 3094.889920844327,
+     "uses": 2934.569920844327,
+     "state_bits": 16032
+    }
+   },
+   {
+    "condition": "iot-m10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4edf73d990",
+     "success": 0.04221635883905013,
+     "cost": 10082.56,
+     "uses": 9602.0,
+     "state_bits": 48056,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m2",
+     "success": 0.13192612137203166,
+     "cost": 26290.915039577838,
+     "uses": 25089.715039577837,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "success": 0.2598944591029024,
+     "cost": 2674.634406332454,
+     "uses": 2321.274406332454,
+     "state_bits": 35336
+    }
+   }
+  ],
+  "10000": [
+   {
+    "condition": "clean",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-1fb6d19f2b",
+     "success": 1.0,
+     "cost": 177.0373129287599,
+     "uses": 172.2269129287599,
+     "state_bits": 48104,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m8",
+     "success": 1.0,
+     "cost": 106.95842955145119,
+     "uses": 94.94722955145119,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.9-m8-b1",
+     "success": 1.0,
+     "cost": 35.429897625329815,
+     "uses": 31.897097625329817,
+     "state_bits": 35328
+    }
+   },
+   {
+    "condition": "bsc-0.005",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "success": 1.0,
+     "cost": 689.594910817942,
+     "uses": 684.802110817942,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r5-m1",
+     "success": 0.9986807387862797,
+     "cost": 1890.6127831134563,
+     "uses": 1878.6015831134564,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.8-m1-b1",
+     "success": 0.9973614775725593,
+     "cost": 142.4715715039578,
+     "uses": 120.26517150395779,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "bsc-0.02",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "success": 1.0,
+     "cost": 959.2725192612137,
+     "uses": 954.5013192612137,
+     "state_bits": 47712,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9947229551451188,
+     "cost": 3017.7737329815304,
+     "uses": 3005.7625329815305,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.7-m1-b1",
+     "success": 0.9986807387862797,
+     "cost": 159.67869551451187,
+     "uses": 137.47229551451187,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "bsc-0.05",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "success": 0.996042216358839,
+     "cost": 1030.1429234828495,
+     "uses": 1025.3509234828496,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9907651715039578,
+     "cost": 3769.215166226913,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.5-m1-b1",
+     "success": 0.9986807387862797,
+     "cost": 214.02170343007916,
+     "uses": 191.81530343007915,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "bsc-0.1",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "success": 0.9986807387862797,
+     "cost": 1542.8311852242746,
+     "uses": 1538.0263852242745,
+     "state_bits": 48048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r16-m8",
+     "success": 0.9947229551451188,
+     "cost": 6088.634691292876,
+     "uses": 6076.622691292876,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "success": 1.0,
+     "cost": 310.93175514511876,
+     "uses": 288.72295514511876,
+     "state_bits": 222088
+    }
+   },
+   {
+    "condition": "awgn-16",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-9bd826f560",
+     "success": 1.0,
+     "cost": 233.11039155672822,
+     "uses": 228.30079155672823,
+     "state_bits": 48096,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 1.0,
+     "cost": 387.7315166226913,
+     "uses": 375.7203166226913,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.9-m6-b1",
+     "success": 1.0,
+     "cost": 45.70958100263852,
+     "uses": 42.17678100263852,
+     "state_bits": 35328
+    }
+   },
+   {
+    "condition": "awgn-12",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-f27525f244",
+     "success": 1.0,
+     "cost": 347.71117467018473,
+     "uses": 342.9023746701847,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 1.0,
+     "cost": 387.7315166226913,
+     "uses": 375.7203166226913,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.7-m6-b1",
+     "success": 0.996042216358839,
+     "cost": 57.53543852242744,
+     "uses": 54.00263852242744,
+     "state_bits": 35328
+    }
+   },
+   {
+    "condition": "awgn-8",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-5c3e6c926d",
+     "success": 1.0,
+     "cost": 517.4842617414248,
+     "uses": 512.6754617414248,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 1.0,
+     "cost": 763.4518332453827,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.7-m4-b1",
+     "success": 1.0,
+     "cost": 83.96551767810026,
+     "uses": 80.43271767810026,
+     "state_bits": 35328
+    }
+   },
+   {
+    "condition": "awgn-4",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "success": 1.0,
+     "cost": 689.594910817942,
+     "uses": 684.802110817942,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r4-m1",
+     "success": 0.9986807387862797,
+     "cost": 1514.8924664907652,
+     "uses": 1502.8812664907653,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.5-m4-b1",
+     "success": 0.9947229551451188,
+     "cost": 115.29269445910289,
+     "uses": 111.7598944591029,
+     "state_bits": 35328
+    }
+   },
+   {
+    "condition": "awgn-0",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-01ee6595bb",
+     "success": 1.0,
+     "cost": 1030.1429234828495,
+     "uses": 1025.3509234828496,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 1.0,
+     "cost": 3769.215166226913,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.6-m1-b1",
+     "success": 0.9947229551451188,
+     "cost": 182.38318100263854,
+     "uses": 160.17678100263853,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "awgn-m3",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "success": 0.9973614775725593,
+     "cost": 1542.8311852242746,
+     "uses": 1538.0263852242745,
+     "state_bits": 48048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r24-m1",
+     "success": 1.0,
+     "cost": 9029.299598944592,
+     "uses": 9017.287598944591,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "success": 1.0,
+     "cost": 310.93175514511876,
+     "uses": 288.72295514511876,
+     "state_bits": 222088
+    }
+   },
+   {
+    "condition": "awgn-m6",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-398b20edb4",
+     "success": 0.9920844327176781,
+     "cost": 3084.8975408970973,
+     "uses": 3080.1055408970974,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r48-m1",
+     "success": 0.9986807387862797,
+     "cost": 18046.58719788918,
+     "uses": 18034.575197889182,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.2-m1-b1",
+     "success": 0.9986807387862797,
+     "cost": 501.7446585751979,
+     "uses": 479.5382585751979,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "burst",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-rs-07f25c13c5",
+     "success": 0.9947229551451188,
+     "cost": 959.2725192612137,
+     "uses": 954.5013192612137,
+     "state_bits": 47712,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.996042216358839,
+     "cost": 3769.215166226913,
+     "uses": 3757.203166226913,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "success": 0.996042216358839,
+     "cost": 262.2341044854881,
+     "uses": 240.02770448548813,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "packet-loss",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "success": 0.978891820580475,
+     "cost": 518.1597234828496,
+     "uses": 513.3509234828496,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.978891820580475,
+     "cost": 763.4518332453827,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.5-m1-b4",
+     "success": 0.9986807387862797,
+     "cost": 215.06080422163586,
+     "uses": 192.84960422163587,
+     "state_bits": 222112
+    }
+   },
+   {
+    "condition": "packet-loss-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-0c871329c4",
+     "success": 0.9010554089709762,
+     "cost": 684.4216,
+     "uses": 684.0,
+     "state_bits": 4216,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.9010554089709762,
+     "cost": 763.4518332453827,
+     "uses": 751.4406332453826,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b2",
+     "success": 0.9920844327176781,
+     "cost": 311.41940474934034,
+     "uses": 289.20580474934036,
+     "state_bits": 222136
+    }
+   },
+   {
+    "condition": "fading",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4edf73d990",
+     "success": 0.9868073878627969,
+     "cost": 9252.8056,
+     "uses": 9248.0,
+     "state_bits": 48056,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r48-m2",
+     "success": 0.9907651715039578,
+     "cost": 18106.57664379947,
+     "uses": 18094.564643799473,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.5-m1-b4",
+     "success": 0.9986807387862797,
+     "cost": 343.0608042216359,
+     "uses": 320.8496042216359,
+     "state_bits": 222112
+    }
+   },
+   {
+    "condition": "fading-16",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-2fb269f7f6",
+     "success": 0.9934036939313984,
+     "cost": 3104.416,
+     "uses": 3104.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r12-m1",
+     "success": 0.9920844327176781,
+     "cost": 4552.655799472295,
+     "uses": 4540.6437994722955,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.5-m1-b2",
+     "success": 0.9973614775725593,
+     "cost": 278.0265034300792,
+     "uses": 255.81530343007915,
+     "state_bits": 222112
+    }
+   },
+   {
+    "condition": "cellular-20",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-e1d8206f81",
+     "success": 0.9986807387862797,
+     "cost": 777.2415176781003,
+     "uses": 772.4327176781003,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r3-m2",
+     "success": 0.9947229551451188,
+     "cost": 1433.4906722955143,
+     "uses": 1421.4794722955144,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.7-m4-b1",
+     "success": 0.9934036939313984,
+     "cost": 219.78655831134566,
+     "uses": 197.58015831134566,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "cellular-15",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-480dcf5ef8",
+     "success": 1.0,
+     "cost": 1395.17089182058,
+     "uses": 1390.37889182058,
+     "state_bits": 47920,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r5-m2",
+     "success": 0.996042216358839,
+     "cost": 2265.482017941953,
+     "uses": 2253.470817941953,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.4-m4-b1",
+     "success": 0.996042216358839,
+     "cost": 331.3827588390501,
+     "uses": 309.1763588390501,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "cellular-10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "success": 0.9947229551451188,
+     "cost": 2476.5774965699206,
+     "uses": 2471.7846965699205,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9920844327176781,
+     "cost": 4432.359862796834,
+     "uses": 4420.347862796834,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "success": 0.9920844327176781,
+     "cost": 450.0934712401055,
+     "uses": 427.8870712401055,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "cellular-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9986807387862797,
+     "cost": 10631.936000000002,
+     "uses": 10631.520000000002,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r24-m1",
+     "success": 0.9907651715039578,
+     "cost": 10497.379598944592,
+     "uses": 10485.367598944591,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.125-m1-b1",
+     "success": 0.9920844327176781,
+     "cost": 1122.9520253298151,
+     "uses": 1119.417625329815,
+     "state_bits": 35344
+    }
+   },
+   {
+    "condition": "cellular-0",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.899736147757256,
+     "cost": 10631.936000000002,
+     "uses": 10631.520000000002,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.9986807387862797,
+     "cost": 27839.510469656994,
+     "uses": 27827.498469656995,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.996042216358839,
+     "cost": 15345.13928021108,
+     "uses": 15344.78248021108,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "cellular-fast-20",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-c02d976ddc",
+     "success": 0.9986807387862797,
+     "cost": 1387.1408,
+     "uses": 1386.7199999999998,
+     "state_bits": 4208,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r3-m1",
+     "success": 0.996042216358839,
+     "cost": 1433.4906722955143,
+     "uses": 1421.4794722955144,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.6-m4-b1",
+     "success": 0.9973614775725593,
+     "cost": 294.38729709762526,
+     "uses": 272.1808970976253,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "cellular-fast-10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "success": 0.996042216358839,
+     "cost": 2476.5774965699206,
+     "uses": 2471.7846965699205,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9920844327176781,
+     "cost": 3610.937849076517,
+     "uses": 3598.926649076517,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.3333-m1-b1",
+     "success": 0.9934036939313984,
+     "cost": 490.54695303430066,
+     "uses": 468.33815303430066,
+     "state_bits": 222088
+    }
+   },
+   {
+    "condition": "wifi-25",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-rs-778dd54608",
+     "success": 0.9973614775725593,
+     "cost": 485.2101635883905,
+     "uses": 480.4221635883905,
+     "state_bits": 47880,
+     "family": "rs"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m6",
+     "success": 0.9907651715039578,
+     "cost": 530.6391683377309,
+     "uses": 518.6279683377309,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.9-m6-b1",
+     "success": 1.0,
+     "cost": 321.81348179419524,
+     "uses": 320.21108179419525,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "wifi-20",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-cc636555b4",
+     "success": 0.9934036939313984,
+     "cost": 486.0760907651715,
+     "uses": 481.2664907651715,
+     "state_bits": 48096,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r1-m1",
+     "success": 0.9947229551451188,
+     "cost": 690.6391683377309,
+     "uses": 678.6279683377309,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.7-m6-b1",
+     "success": 0.9986807387862797,
+     "cost": 322.0245635883905,
+     "uses": 320.4221635883905,
+     "state_bits": 16024
+    }
+   },
+   {
+    "condition": "wifi-15",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-f27525f244",
+     "success": 0.9907651715039578,
+     "cost": 646.497454353562,
+     "uses": 641.688654353562,
+     "state_bits": 48088,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r2-m1",
+     "success": 0.9986807387862797,
+     "cost": 1169.3726775725593,
+     "uses": 1157.3614775725594,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.8-m4-b1",
+     "success": 0.9920844327176781,
+     "cost": 324.16604538258576,
+     "uses": 320.63324538258576,
+     "state_bits": 35328
+    }
+   },
+   {
+    "condition": "wifi-10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-0c30a36633",
+     "success": 0.9947229551451188,
+     "cost": 1127.7479451187335,
+     "uses": 1122.9551451187335,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r4-m1",
+     "success": 0.9986807387862797,
+     "cost": 2284.939959894459,
+     "uses": 2272.9287598944593,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.5-m4-b1",
+     "success": 0.9934036939313984,
+     "cost": 344.3172179419525,
+     "uses": 322.1108179419525,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "wifi-5",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-3bbdcf4628",
+     "success": 0.9947229551451188,
+     "cost": 2247.7599451187334,
+     "uses": 2242.9551451187335,
+     "state_bits": 48048,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r8-m1",
+     "success": 0.9920844327176781,
+     "cost": 4340.8766353562005,
+     "uses": 4328.865435356201,
+     "state_bits": 120112
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.4-m1-b1",
+     "success": 0.9973614775725593,
+     "cost": 540.6232865435356,
+     "uses": 518.4168865435356,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "iot-20",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-polar5g-6d1ebd4759",
+     "success": 0.9920844327176781,
+     "cost": 2148.4339609498684,
+     "uses": 2143.641160949868,
+     "state_bits": 47928,
+     "family": "polar5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r10-m1",
+     "success": 0.9947229551451188,
+     "cost": 3928.8879894459105,
+     "uses": 3916.8759894459104,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p-1-r0.6-m1-b1",
+     "success": 0.9920844327176781,
+     "cost": 192.54149234828498,
+     "uses": 170.33509234828497,
+     "state_bits": 222064
+    }
+   },
+   {
+    "condition": "iot-10",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9934036939313984,
+     "cost": 9602.416,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r32-m1",
+     "success": 0.9934036939313984,
+     "cost": 12538.684823218999,
+     "uses": 12526.672823218998,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.1-m1-b1",
+     "success": 0.9907651715039578,
+     "cost": 6888.300591029024,
+     "uses": 6887.944591029024,
+     "state_bits": 3560
+    }
+   },
+   {
+    "condition": "iot-5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.9261213720316622,
+     "cost": 9602.416,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.9907651715039578,
+     "cost": 25062.658437994723,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.9854881266490765,
+     "cost": 13773.28292137203,
+     "uses": 13772.926121372031,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "iot-0",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.7229551451187335,
+     "cost": 9602.416,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.8825857519788918,
+     "cost": 25062.658437994723,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p0-r0.05-m1-b1",
+     "success": 0.8839050131926122,
+     "cost": 13773.28292137203,
+     "uses": 13772.926121372031,
+     "state_bits": 3568
+    }
+   },
+   {
+    "condition": "iot-m5",
+    "best_conv": {
+     "profile": "structured-cbor-ldpc5g-8fbaefae15",
+     "success": 0.3548812664907652,
+     "cost": 9602.416,
+     "uses": 9602.0,
+     "state_bits": 4160,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m1",
+     "success": 0.554089709762533,
+     "cost": 25062.658437994723,
+     "uses": 25050.646437994725,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p2000-r0.05-m1-b1",
+     "success": 0.6754617414248021,
+     "cost": 2936.173120844327,
+     "uses": 2934.569920844327,
+     "state_bits": 16032
+    }
+   },
+   {
+    "condition": "iot-m10",
+    "best_conv": {
+     "profile": "structured-cbor_zstd_dict-ldpc5g-4edf73d990",
+     "success": 0.04221635883905013,
+     "cost": 9606.8056,
+     "uses": 9602.0,
+     "state_bits": 48056,
+     "family": "ldpc5g"
+    },
+    "v1": {
+     "profile": "semlink-v1-r64-m2",
+     "success": 0.13192612137203166,
+     "cost": 25101.727039577836,
+     "uses": 25089.715039577837,
+     "state_bits": 120120
+    },
+    "v2": {
+     "profile": "semcom-structured-p8000-r0.05-m1-b1",
+     "success": 0.2598944591029024,
+     "cost": 2324.808006332454,
+     "uses": 2321.274406332454,
+     "state_bits": 35336
+    }
+   }
+  ]
+ },
+ "state": {
+  "semlink": [
+   10950
+  ],
+  "semcom": [
+   20,
+   1205,
+   3042,
+   20498
+  ],
+  "rs": [
+   13,
+   4111
+  ],
+  "conv": [
+   13,
+   4111
+  ],
+  "ldpc5g": [
+   13,
+   4111
+  ],
+  "polar5g": [
+   13,
+   4111
+  ]
+ },
+ "silent": {
+  "semlink": [
+   438,
+   1618330
+  ],
+  "semcom": [
+   0,
+   3714200
+  ],
+  "rs": [
+   0,
+   795900
+  ],
+  "conv": [
+   0,
+   530600
+  ],
+  "ldpc5g": [
+   0,
+   1591800
+  ],
+  "polar5g": [
+   0,
+   1061200
+  ]
+ },
+ "tolerance": {
+  "1": {
+   "best_conv": {
+    "AWGN": "awgn-m6",
+    "BSC": "bsc-0.1",
+    "Celular": "cellular-5",
+    "Wi-Fi": "wifi-5",
+    "IoT": "iot-10"
+   },
+   "v1": {
+    "AWGN": "awgn-m6",
+    "BSC": "bsc-0.1",
+    "Celular": "cellular-0",
+    "Wi-Fi": "wifi-5",
+    "IoT": "iot-5"
+   },
+   "v2": {
+    "AWGN": "awgn-m6",
+    "BSC": "bsc-0.1",
+    "Celular": "cellular-0",
+    "Wi-Fi": "wifi-5",
+    "IoT": "iot-10"
+   }
+  }
+ }
+}

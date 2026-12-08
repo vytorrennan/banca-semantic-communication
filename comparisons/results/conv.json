@@ -1,0 +1,205 @@
+[
+  {
+    "snr_db": 0.0,
+    "ber": 0.00022786458333333334,
+    "bler": 0.04666666666666667,
+    "throughput_bps": 11064.908620600288,
+    "frames": 150
+  },
+  {
+    "snr_db": 0.25,
+    "ber": 0.00012369791666666668,
+    "bler": 0.02,
+    "throughput_bps": 11042.722112035495,
+    "frames": 150
+  },
+  {
+    "snr_db": 0.5,
+    "ber": 0.00013020833333333333,
+    "bler": 0.02666666666666667,
+    "throughput_bps": 11048.588165721481,
+    "frames": 150
+  },
+  {
+    "snr_db": 0.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11087.991078416982,
+    "frames": 150
+  },
+  {
+    "snr_db": 1.0,
+    "ber": 2.604166666666667e-05,
+    "bler": 0.006666666666666667,
+    "throughput_bps": 11062.681431007972,
+    "frames": 150
+  },
+  {
+    "snr_db": 1.25,
+    "ber": 1.953125e-05,
+    "bler": 0.006666666666666667,
+    "throughput_bps": 10968.220880045345,
+    "frames": 150
+  },
+  {
+    "snr_db": 1.5,
+    "ber": 1.3020833333333334e-05,
+    "bler": 0.006666666666666667,
+    "throughput_bps": 10934.758539165678,
+    "frames": 150
+  },
+  {
+    "snr_db": 1.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11030.976409786377,
+    "frames": 150
+  },
+  {
+    "snr_db": 2.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11037.495247937362,
+    "frames": 150
+  },
+  {
+    "snr_db": 2.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11046.815799993754,
+    "frames": 150
+  },
+  {
+    "snr_db": 2.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11049.729254378617,
+    "frames": 150
+  },
+  {
+    "snr_db": 2.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11012.745508025793,
+    "frames": 150
+  },
+  {
+    "snr_db": 3.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 10694.136424553157,
+    "frames": 150
+  },
+  {
+    "snr_db": 3.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 10527.47173866948,
+    "frames": 150
+  },
+  {
+    "snr_db": 3.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 9938.332642725169,
+    "frames": 150
+  },
+  {
+    "snr_db": 3.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11068.393827644215,
+    "frames": 150
+  },
+  {
+    "snr_db": 4.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11044.196266472816,
+    "frames": 150
+  },
+  {
+    "snr_db": 4.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11081.506647330312,
+    "frames": 150
+  },
+  {
+    "snr_db": 4.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 10650.69444149678,
+    "frames": 150
+  },
+  {
+    "snr_db": 4.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11066.894484655304,
+    "frames": 150
+  },
+  {
+    "snr_db": 5.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11077.761290342345,
+    "frames": 150
+  },
+  {
+    "snr_db": 5.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 10999.735229562304,
+    "frames": 150
+  },
+  {
+    "snr_db": 5.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11020.656448871669,
+    "frames": 150
+  },
+  {
+    "snr_db": 5.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11041.812506520337,
+    "frames": 150
+  },
+  {
+    "snr_db": 6.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11043.26358594431,
+    "frames": 150
+  },
+  {
+    "snr_db": 6.25,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11066.42030049761,
+    "frames": 150
+  },
+  {
+    "snr_db": 6.5,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11040.853814319657,
+    "frames": 150
+  },
+  {
+    "snr_db": 6.75,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11084.84818785569,
+    "frames": 150
+  },
+  {
+    "snr_db": 7.0,
+    "ber": 0.0,
+    "bler": 0.0,
+    "throughput_bps": 11102.412749823054,
+    "frames": 150
+  }
+]

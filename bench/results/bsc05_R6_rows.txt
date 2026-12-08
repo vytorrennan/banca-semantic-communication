@@ -1,0 +1,8 @@
+iot_sensor    bsc      0.05     natural  | sem  99.0% (exact  0.0) conf 0.87 | base   0.0% (exact  0.0) | rmse   10.230/   0.000 | syms 291168/244800
+iot_sensor    bsc      0.05     budget   | sem  99.0% (exact  0.0) conf 0.87 | base   0.0% (exact  0.0) | rmse   10.230/   0.000 | syms 291168/244800
+web_analytics bsc      0.05     natural  | sem  96.9% (exact  0.0) conf 0.82 | base   0.0% (exact  0.0) | rmse  222.246/   0.000 | syms 410856/489600
+web_analytics bsc      0.05     budget   | sem  99.2% (exact  0.0) conf 0.83 | base   0.0% (exact  0.0) | rmse    0.000/   0.000 | syms 410856/489600
+fleet         bsc      0.05     natural  | sem  97.7% (exact  0.0) conf 0.82 | base   0.0% (exact  0.0) | rmse 1060.409/   0.000 | syms 422832/489600
+fleet         bsc      0.05     budget   | sem  99.9% (exact  0.0) conf 0.82 | base   0.0% (exact  0.0) | rmse    0.019/   0.000 | syms 422832/489600
+banking       bsc      0.05     natural  | sem  94.6% (exact  0.0) conf 0.81 | base   0.0% (exact  0.0) | rmse 7842.815/   0.000 | syms 441354/489600
+banking       bsc      0.05     budget   | sem  98.5% (exact  0.0) conf 0.82 | base   0.0% (exact  0.0) | rmse   27.310/   0.000 | syms 441354/489600

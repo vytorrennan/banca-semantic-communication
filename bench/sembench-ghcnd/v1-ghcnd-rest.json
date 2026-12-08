@@ -1,0 +1,729 @@
+{
+ "schema": 1,
+ "campaign": "semcom-official-structured-ghcnd-1",
+ "description": "v1 (semlink) under the GHCN-Daily structured protocol: identical contracts, channels, links, sessions and campaign seeds as official-structured-ghcnd.json; only the profile list is replaced by the v1 repetition x modulation grid. Development split only.",
+ "contracts": {
+  "structured": {
+   "objective": "fidelity",
+   "absolute_tolerances": {},
+   "deadline_ms": 30000,
+   "require_accepted": true
+  },
+  "text": {
+   "objective": "fidelity",
+   "max_cer": 0,
+   "deadline_ms": 30000,
+   "require_accepted": true
+  },
+  "image": {
+   "objective": "fidelity",
+   "lossless": false,
+   "min_psnr_db": 30,
+   "min_ssim": 0.95,
+   "deadline_ms": 30000,
+   "require_accepted": true
+  },
+  "audio": {
+   "objective": "fidelity",
+   "lossless": false,
+   "min_snr_db": 20,
+   "deadline_ms": 30000,
+   "require_accepted": true
+  }
+ },
+ "channels": [
+  {
+   "id": "clean",
+   "name": "clean"
+  },
+  {
+   "id": "bsc-0.005",
+   "name": "bsc",
+   "p": 0.005
+  },
+  {
+   "id": "bsc-0.02",
+   "name": "bsc",
+   "p": 0.02
+  },
+  {
+   "id": "bsc-0.05",
+   "name": "bsc",
+   "p": 0.05
+  },
+  {
+   "id": "bsc-0.1",
+   "name": "bsc",
+   "p": 0.1
+  },
+  {
+   "id": "awgn-16",
+   "name": "awgn",
+   "esn0_db": 16
+  },
+  {
+   "id": "awgn-12",
+   "name": "awgn",
+   "esn0_db": 12
+  },
+  {
+   "id": "awgn-8",
+   "name": "awgn",
+   "esn0_db": 8
+  },
+  {
+   "id": "awgn-4",
+   "name": "awgn",
+   "esn0_db": 4
+  },
+  {
+   "id": "awgn-0",
+   "name": "awgn",
+   "esn0_db": 0
+  },
+  {
+   "id": "awgn-m3",
+   "name": "awgn",
+   "esn0_db": -3
+  },
+  {
+   "id": "awgn-m6",
+   "name": "awgn",
+   "esn0_db": -6
+  },
+  {
+   "id": "burst",
+   "name": "burst",
+   "enter": 0.01,
+   "leave": 0.1,
+   "p_bad": 0.4,
+   "p_good": 0.001
+  },
+  {
+   "id": "packet-loss",
+   "name": "awgn",
+   "esn0_db": 8,
+   "packet_loss": 0.02
+  },
+  {
+   "id": "packet-loss-10",
+   "name": "awgn",
+   "esn0_db": 8,
+   "packet_loss": 0.1
+  },
+  {
+   "id": "fading",
+   "name": "rayleigh",
+   "esn0_db": 8,
+   "pilots": 32
+  },
+  {
+   "id": "fading-16",
+   "name": "rayleigh",
+   "esn0_db": 16,
+   "pilots": 32
+  },
+  {
+   "id": "cellular-20",
+   "link": "cellular",
+   "esn0_db": 20
+  },
+  {
+   "id": "cellular-15",
+   "link": "cellular",
+   "esn0_db": 15
+  },
+  {
+   "id": "cellular-10",
+   "link": "cellular",
+   "esn0_db": 10
+  },
+  {
+   "id": "cellular-5",
+   "link": "cellular",
+   "esn0_db": 5
+  },
+  {
+   "id": "cellular-0",
+   "link": "cellular",
+   "esn0_db": 0
+  },
+  {
+   "id": "cellular-fast-20",
+   "link": "cellular",
+   "esn0_db": 20,
+   "speed_mps": 33.3
+  },
+  {
+   "id": "cellular-fast-10",
+   "link": "cellular",
+   "esn0_db": 10,
+   "speed_mps": 33.3
+  },
+  {
+   "id": "wifi-25",
+   "link": "wifi",
+   "esn0_db": 25
+  },
+  {
+   "id": "wifi-20",
+   "link": "wifi",
+   "esn0_db": 20
+  },
+  {
+   "id": "wifi-15",
+   "link": "wifi",
+   "esn0_db": 15
+  },
+  {
+   "id": "wifi-10",
+   "link": "wifi",
+   "esn0_db": 10
+  },
+  {
+   "id": "wifi-5",
+   "link": "wifi",
+   "esn0_db": 5
+  },
+  {
+   "id": "iot-20",
+   "link": "iot",
+   "esn0_db": 20
+  },
+  {
+   "id": "iot-10",
+   "link": "iot",
+   "esn0_db": 10
+  },
+  {
+   "id": "iot-5",
+   "link": "iot",
+   "esn0_db": 5
+  },
+  {
+   "id": "iot-0",
+   "link": "iot",
+   "esn0_db": 0
+  },
+  {
+   "id": "iot-m5",
+   "link": "iot",
+   "esn0_db": -5
+  },
+  {
+   "id": "iot-m10",
+   "link": "iot",
+   "esn0_db": -10
+  }
+ ],
+ "profiles": [
+  {
+   "id": "semlink-v1-r3-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 3,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r4-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 4,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r4-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 4,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r4-m4",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 4,
+    "bits_per_symbol": 4
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r4-m8",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 4,
+    "bits_per_symbol": 8
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r5-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 5,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r5-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 5,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r5-m4",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 5,
+    "bits_per_symbol": 4
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r5-m6",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 5,
+    "bits_per_symbol": 6
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r5-m8",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 5,
+    "bits_per_symbol": 8
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r6-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 6,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r6-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 6,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r6-m4",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 6,
+    "bits_per_symbol": 4
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r6-m6",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 6,
+    "bits_per_symbol": 6
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r6-m8",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 6,
+    "bits_per_symbol": 8
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r8-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 8,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r8-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 8,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r8-m4",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 8,
+    "bits_per_symbol": 4
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r8-m6",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 8,
+    "bits_per_symbol": 6
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r8-m8",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 8,
+    "bits_per_symbol": 8
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r24-m8",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 24,
+    "bits_per_symbol": 8
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r32-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 32,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r32-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 32,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r48-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 48,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r48-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 48,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r64-m1",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 64,
+    "bits_per_symbol": 1
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  },
+  {
+   "id": "semlink-v1-r64-m2",
+   "family": "semlink",
+   "role": "candidate",
+   "factory": "semlink.sembench_adapter:Factory",
+   "modalities": [
+    "structured"
+   ],
+   "settings": {
+    "repetitions": 64,
+    "bits_per_symbol": 2
+   },
+   "code_artifacts": [
+    "/content/semantic-communication/semcom",
+    "/content/semantic-communication/semlink"
+   ]
+  }
+ ],
+ "calibration_seeds": [
+  101
+ ],
+ "test_seeds": [
+  201
+ ],
+ "budgets": [
+  1000000000.0
+ ],
+ "session_lengths": [
+  1,
+  100,
+  10000
+ ],
+ "symbol_rate": 1000000.0,
+ "transport": {
+  "max_attempts": 1,
+  "rtt_ms": 20,
+  "feedback_coded_bits": 192
+ },
+ "mixed_weights": {
+  "structured": 0.25,
+  "text": 0.25,
+  "image": 0.25,
+  "audio": 0.25
+ },
+ "profile_timeout_seconds": 86400,
+ "claims": {
+  "target_success": 0.99,
+  "primary": "robustness",
+  "max_size_increase": 0.0,
+  "alpha": 0.05,
+  "min_groups": 200,
+  "noninferiority_margin": 0.02,
+  "min_saving": 0.01,
+  "bootstrap_replicates": 20000,
+  "required_families": [
+   "rs",
+   "ldpc5g",
+   "conv",
+   "polar5g"
+  ],
+  "require_learned_baselines": [],
+  "planned_final_groups": 1000
+ },
+ "population_definition": "the GHCN-Daily station network (NOAA NCEI GHCN-Daily, 2000-2024): one hashed station-day per 1-degree cell among stations with TMAX, TMIN and PRCP; records whose cell centres are within 1000 km are at least 7 days apart. Most cells are in the US, Russia, Canada, Australia, China and Mexico; Africa, South America and the oceans are sparse. Not global weather.",
+ "independence_review_reference": null,
+ "baseline_review_reference": null,
+ "independent_test_custody_reference": "Final split data/ghcnd/splits/final.jsonl (1264 cells, sha256 baae2990306ebed2b0f318df1a3a3c0013e3f02fdfc85261f4377ae6a52962f9, committed in semcom 6705f17 before calibration) was sent to Marcio Martins (independent custodian) on 2026-11-25; his hash statement is recorded in docs/custody/ when received. The final records can be rebuilt from public NOAA data with the evaluator's recipe. Custody fixes the final in advance and gives an outside witness of the copy used at seal time; it does not make the records secret. Training reads only train.jsonl. Development, calibration and any probe read only their split files, never raw station files or the full manifest. Nobody on the semcom side opens, decodes or computes anything on the final cells before the final run."
+}

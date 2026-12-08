@@ -1,0 +1,8 @@
+app_health    bsc      0.05     natural  | sem  95.8% (exact  0.0) conf 0.82 | base   0.0% (exact  0.0) | rmse 2429.193/   0.000 | syms 450180/489600  [R=6]
+app_health    bsc      0.05     budget   | sem  98.6% (exact  0.0) conf 0.82 | base   0.0% (exact  0.0) | rmse 3122.443/   0.000 | syms 450180/489600  [R=6]
+market        bsc      0.05     natural  | sem  98.1% (exact  0.0) conf 0.84 | base   0.0% (exact  0.0) | rmse   28.391/   0.000 | syms 284562/244800  [R=6]
+market        bsc      0.05     budget   | sem  98.1% (exact  0.0) conf 0.84 | base   0.0% (exact  0.0) | rmse   28.391/   0.000 | syms 284562/244800  [R=6]
+banking       bsc      0.05     natural  | sem  94.6% (exact  0.0) conf 0.81 | base   0.0% (exact  0.0) | rmse 7842.815/   0.000 | syms 441354/489600  [R=6]
+banking       bsc      0.05     natural  | sem  99.7% (exact  0.0) conf 0.83 | base   0.0% (exact  0.0) | rmse    0.001/   0.000 | syms 514913/489600  [R=7]
+banking       bsc      0.05     natural  | sem  99.9% (exact  0.0) conf 0.83 | base   0.0% (exact  0.0) | rmse  637.776/   0.000 | syms 588472/489600  [R=8]
+banking       bsc      0.05     budget   | sem  99.7% (exact  0.0) conf 0.83 | base   0.0% (exact  0.0) | rmse    0.001/   0.000 | syms 514913/489600  [R=7]

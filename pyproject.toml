@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semlink"
+version = "1.0.0"
+description = "Drop-in semantic payload codec: learned-codebook joint source-channel coding over HTTP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["semantic-communication", "codec", "jscc", "http", "6g"]
+dependencies = [
+    "numpy>=1.20",
+]
+
+[project.optional-dependencies]
+flask = ["flask>=3.0"]
+django = ["django>=4.0"]
+webapp = ["flask>=3.0"]
+
+[tool.setuptools]
+packages = ["semcom", "semlink"]

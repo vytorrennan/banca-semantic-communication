@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>semcom+json — semantic HTTP payload layer</title>
+<style>
+  body { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+         max-width: 960px; margin: 2rem auto; padding: 0 1rem; background:#0f1115; color:#e6e6e6; line-height:1.5; }
+  h1 { font-size: 1.3rem; } h2 { font-size: 1.05rem; margin-top: 2rem; color:#7fb7ff; }
+  code { background:#1c212b; padding:1px 5px; border-radius:4px; }
+  button { background:#2563eb; color:#fff; border:0; padding:8px 16px; border-radius:6px; cursor:pointer; font:inherit; }
+  button:disabled { background:#3b4457; cursor:wait; }
+  input { background:#1c212b; color:#e6e6e6; border:1px solid #3b4457; padding:6px; border-radius:6px; font:inherit; }
+  table { border-collapse: collapse; margin: 12px 0; width:100%; }
+  th, td { border:1px solid #2b3340; padding:6px 10px; text-align:right; }
+  th { background:#1c212b; } td:first-child { text-align:left; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:0.8rem; }
+  .ok { background:#14532d; color:#86efac; } .warn { background:#7c2d12; color:#fdba74; }
+  .panel { background:#161a22; border:1px solid #2b3340; border-radius:8px; padding:12px 16px; margin:12px 0; }
+  .kv { display:grid; grid-template-columns: 240px 1fr; gap:4px 12px; }
+  .kv div { border-bottom:1px dashed #232a36; padding:3px 0; }
+  .hex { word-break:break-all; background:#0b0e13; padding:8px; border-radius:6px; font-size:0.85rem; }
+  .mono { font-size:0.85rem; }
+  .muted { color:#8b95a7; font-size:0.9rem; }
+</style>
+</head>
+<body>
+<h1>semcom+json — semantic communication as a negotiated HTTP payload layer</h1>
+<p class="muted">
+The server and a negotiated client share a <b>codebook</b> (a learned model of the
+telemetry message vocabulary). When the client advertises
+<code>Accept-Encoding: semcom+json</code> with the right
+<code>X-Semcom-Hash</code>, the server returns an <b>opaque semantic body</b> instead
+of JSON — roughly half the bytes, decodable back to meaning by soft-MAP against the
+codebook. No matching hash, or no negotiation header, and the server falls back to
+plain JSON. (Transport stays normal HTTP; this layer only encodes the <i>payload</i>.)
+</p>
+
+<h2>Capabilities</h2>
+<div class="panel kv" id="info"></div>
+
+<h2>1 · Downstream: negotiated semantic response</h2>
+<p class="muted">Fetches one telemetry message with the negotiation headers, shows the
+raw semantic body, then POSTs that same body back so the <i>server</i> proves it can
+decode it. The browser cannot decode without numpy — the server's reconstruction is
+the round-trip proof.</p>
+<button id="btnFetch" onclick="fetchDemo()">Fetch telemetry (semcom+json)</button>
+<div class="panel" id="downstream" style="display:none"></div>
+
+<h2>2 · Send / receive verification</h2>
+<p class="muted">The message the server <i>sent</i> versus what the semantic decoder
+<i>recovered</i>, field by field. <code>flip=0</code> is the clean round-trip (bytes
+differ only by float quantization); a nonzero <code>flip</code> corrupts the transmitted
+bits through a simulated BSC channel first, so you can watch fields degrade.</p>
+<label>BSC flip probability <input id="rtFlip" type="number" step="0.005" min="0" max="0.2" value="0"></label>
+<button onclick="runRoundtrip()" style="margin-left:12px">Send / receive</button>
+<div class="panel" id="roundtrip" style="display:none"></div>
+
+<h2>3 · Fallback: plain JSON</h2>
+<p class="muted">Same endpoint, no negotiation headers → ordinary <code>application/json</code>.</p>
+<button onclick="fetchPlain()">Fetch telemetry (plain JSON)</button>
+<pre class="panel" id="plain" style="display:none"></pre>
+
+<h2>4 · Noisy channel: semantic vs RS(255,191) bit-by-bit</h2>
+<p class="muted">Simulated BSC link. The semantic stream gets adaptive repetition
+(R=1/3/5/7 by damage), soft-combined before a single MAP decode. The baseline gets
+RS(255,191) + soft-erasure decoding, once.</p>
+<label>BSC flip probability <input id="flip" type="number" step="0.005" min="0" max="0.2" value="0.03"></label>
+<button onclick="fetchNoisy()" style="margin-left:12px">Run</button>
+<div class="panel" id="noisy" style="display:none"></div>
+
+<h2>5 · Channel codes head-to-head (BSC)</h2>
+<p class="muted">The four classic FEC baselines — LDPC, polar, convolutional (Viterbi),
+Reed–Solomon — over the same binary symmetric channel at one flip probability. BER/BLER
+are over the decoded info bits (a frame the codec cannot recover counts as its whole
+payload in error). The semantic codec's <i>meaning</i> score is shown for context: it is a
+different metric (within 0.5% span, never bit-exact) but the same channel.</p>
+<label>BSC flip probability <input id="ccFlip" type="number" step="0.005" min="0" max="0.2" value="0.05"></label>
+<label style="margin-left:12px">frames/code <input id="ccN" type="number" step="1" min="2" max="12" value="8"></label>
+<button onclick="runCodes()" style="margin-left:12px">Run</button>
+<div class="panel" id="codes" style="display:none"></div>
+
+<script>
+let HASH = null;
+
+async function getInfo() {
+  const r = await fetch('/api/info');
+  const info = await r.json();
+  HASH = info.codebook_hash;
+  document.getElementById('info').innerHTML = Object.entries(info)
+    .map(([k, v]) => `<div><b>${k}</b></div><div>${v}</div>`).join('');
+}
+getInfo();
+
+function hex(b) {
+  let s = '';
+  for (const x of b.slice(0, 40)) s += x.toString(16).padStart(2, '0') + ' ';
+  return b.byteLength > 40 ? s + ' …' : s;
+}
+
+async function fetchDemo() {
+  const btn = document.getElementById('btnFetch');
+  btn.disabled = true;
+  const out = document.getElementById('downstream');
+  out.style.display = '';
+  const r = await fetch('/api/telemetry', { headers: { 'X-Semcom-Encoding': 'semcom+json', 'X-Semcom-Hash': HASH } });
+  const body = new Uint8Array(await r.arrayBuffer());
+  const conf = r.headers.get('X-Semcom-Confidence');
+  const saving = r.headers.get('X-Semcom-Saving');
+  const jsonBytes = r.headers.get('X-Semcom-Json-Bytes');
+  const bodyBytes = r.headers.get('X-Semcom-Body-Bytes');
+  const alerts = r.headers.get('X-Semcom-Alerts');
+
+  const up = await fetch('/api/telemetry', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/vnd.semcom+json' },
+    body: body,
+  });
+  const decoded = await up.json();
+
+  out.innerHTML = `
+    <div class="kv">
+      <div><b>Content-Type</b></div><div>${r.headers.get('Content-Type')}</div>
+      <div><b>Body / JSON size</b></div><div>${bodyBytes} B vs ${jsonBytes} B <span class="badge ok">${saving} saved</span></div>
+      <div><b>Confidence</b></div><div>${conf} ${alerts !== 'none' ? '<span class="badge warn">' + alerts + '</span>' : ''}</div>
+      <div><b>Body hex</b></div><div class="hex">${hex(body)}</div>
+      <div><b>Server reconstruction</b></div><div class="mono">${JSON.stringify(decoded.decoded)}</div>
+      <div><b>Round-trip verdict</b></div><div>decoded ${'received_encoding' in decoded ? 'by server from the raw body above' : ''}, confidence ${decoded.confidence}</div>
+    </div>`;
+  btn.disabled = false;
+}
+
+async function fetchPlain() {
+  const r = await fetch('/api/telemetry');
+  const j = await r.json();
+  const el = document.getElementById('plain');
+  el.style.display = '';
+  el.textContent = 'Content-Type: ' + r.headers.get('Content-Type') + '\n' + JSON.stringify(j, null, 2);
+}
+
+function verdictBadge(v) {
+  if (v === 'exact') return '<span class="badge ok">exact</span>';
+  if (v === 'within 0.5% span') return '<span class="badge" style="background:#713f12;color:#fbbf24">within 0.5% span</span>';
+  return '<span class="badge" style="background:#7f1d1d;color:#fca5a5">' + v + '</span>';
+}
+
+async function runRoundtrip() {
+  const p = document.getElementById('rtFlip').value;
+  const out = document.getElementById('roundtrip');
+  out.style.display = '';
+  out.innerHTML = 'running…';
+  const r = await fetch('/api/demo/roundtrip?flip=' + p);
+  const d = await r.json();
+  const e = d.encoding;
+  let rows = d.fields.map(f => `
+    <tr>
+      <td>${f.path}</td>
+      <td>${f.type}</td>
+      <td>${JSON.stringify(f.sent)}</td>
+      <td>${f.received === null ? '<span class="muted">missing</span>' : JSON.stringify(f.received)}</td>
+      <td>${verdictBadge(f.verdict)}</td>
+    </tr>`).join('');
+  const diff = d.fields.filter(f => f.verdict !== 'exact').length;
+  out.innerHTML = `
+    <div class="kv">
+      <div><b>flip (BSC p)</b></div><div>${d.flip} · repetition R=${d.R}</div>
+      <div><b>Meaning score</b></div><div>${(d.meaning * 100).toFixed(1)}% (${d.fields_ok}/${d.fields_total} fields ${diff === 0 ? 'perfect' : 'with ' + diff + ' non-exact'})</div>
+      <div><b>Exact (byte-level)</b></div><div>${d.exact}% <span class="muted">— semantic is lossy for floats by design</span></div>
+      <div><b>Confidence</b></div><div>${d.confidence} ${d.alerts.length ? '<span class="badge warn">' + d.alerts.join(', ') + '</span>' : ''}</div>
+      <div><b>Wire bytes / JSON</b></div><div>${e.body_bytes} B vs ${e.json_bytes} B (${e.saving}% saved, ${e.bits} bits)</div>
+      <div><b>Body hex</b></div><div class="hex">${e.hex} …</div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">
+      <div><b>SENT (original JSON)</b><pre class="panel" style="white-space:pre-wrap">${JSON.stringify(d.sent, null, 2)}</pre></div>
+      <div><b>RECEIVED (decoded)</b><pre class="panel" style="white-space:pre-wrap">${JSON.stringify(d.received, null, 2)}</pre></div>
+    </div>
+    <table>
+      <tr><th>field</th><th>type</th><th>sent</th><th>received</th><th>verdict</th></tr>
+      ${rows}
+    </table>`;
+}
+
+async function fetchNoisy() {
+  const p = document.getElementById('flip').value;
+  const out = document.getElementById('noisy');
+  out.style.display = '';
+  out.innerHTML = 'running…';
+  const r = await fetch('/api/demo/noisy?flip=' + p + '&n=12');
+  const d = await r.json();
+  const s = d.summary;
+  let rows = d.rows.map(row => `
+    <tr>
+      <td>#${row.i}</td>
+      <td>${row.sem_meaning}%</td>
+      <td>${row.sem_conf}</td>
+      <td>${row.base_meaning}%</td>
+      <td>${row.sem_bits}</td>
+      <td>${row.base_bits}</td>
+    </tr>`).join('');
+  out.innerHTML = `
+    <p>R (repetition) = ${d.R}, messages = ${d.n}</p>
+    <table>
+      <tr><th>message</th><th>semantic meaning</th><th>conf</th><th>bit+RS meaning</th><th>sem bits</th><th>RS bits</th></tr>
+      ${rows}
+    </table>
+    <p><b>Summary</b> — semantic: mean ${s.sem_mean}% (min ${s.sem_min}%) ·
+    bit+RS(255,191): mean ${s.base_mean}% (min ${s.base_min}%)</p>`;
+}
+async function runCodes() {
+  const p = document.getElementById('ccFlip').value;
+  const n = document.getElementById('ccN').value;
+  const out = document.getElementById('codes');
+  out.style.display = '';
+  out.innerHTML = 'running… (polar SC-list is the slow one)';
+  const r = await fetch('/api/demo/codes?flip=' + p + '&n=' + n);
+  const d = await r.json();
+  const s = d.semantic;
+  const fmt = (x, sym) => (x === 0 ? '0' : (x < 0.001 ? x.toExponential(2) : x.toFixed(4)));
+  const rows = d.codes.map(c => `
+    <tr>
+      <td>${c.name}</td>
+      <td>(${c.n}, ${c.k})</td>
+      <td>${c.rate}</td>
+      <td>${fmt(c.ber)}</td>
+      <td>${fmt(c.bler)}</td>
+      <td>${c.decode_ms} ms</td>
+    </tr>`).join('');
+  out.innerHTML = `
+    <div class="kv">
+      <div><b>BSC flip p</b></div><div>${d.flip} · ${d.n} frames per codec</div>
+      <div><b>Uncoded reference</b></div><div>BER ≈ ${d.uncoded_ber}</div>
+      <div><b>Semantic codec</b></div><div>mean ${s.sem_mean}% meaning (min ${s.sem_min}%), rep R=${d.R} <span class="muted">(meaning metric)</span></div>
+    </div>
+    <table>
+      <tr><th>codec</th><th>(n,k)</th><th>rate</th><th>BER</th><th>BLER</th><th>decode time</th></tr>
+      ${rows}
+    </table>`;
+}
+</script>
+</body>
+</html>
